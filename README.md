@@ -17,7 +17,8 @@ This project allows users to add, delete, search student records, and stores dat
 
 📸 Preview
 
-<img width="1333" height="692" alt="Image" src="https://github.com/user-attachments/assets/2bfb5c83-586a-4dfc-9932-8961f830ff78" />
+<img width="1306" height="840" alt="Screenshot 2026-12-23 120554" src="https://github.com/user-attachments/assets/bdc33968-afec-43c7-b2f2-a9b658c7e3be" />
+
 
 
 
